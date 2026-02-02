@@ -1,2 +1,2 @@
 # calculos
-Aplicação C# para efetuar diversos tipo de cálculos
+Aplicacao C# para efetuar diversos tipo de calculos
