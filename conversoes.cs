@@ -20,6 +20,16 @@ namespace Calculos
         }
         
         /// <summary>
+        /// Tipo de conversão de distâncias.
+        /// </summary>
+        public enum ConversaoDistancia
+        {
+            Nulo = 0,
+            MetrosMilhas,
+            MilhasMetros
+        }
+
+        /// <summary>
         /// Conversão de temperaturas.
         /// </summary>
         /// <param name="conversao">A conversão a efetuar.</param>
